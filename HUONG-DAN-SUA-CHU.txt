@@ -46,3 +46,14 @@ Muốn có nhạc nền (tuỳ chọn):
    Không có file nhạc thì nút "Nhạc" tự ẩn.
 
 Mẹo: bấm vào hộp quà dưới gốc cây để hiện câu chúc ngẫu nhiên.
+
+ẢNH KỶ NIỆM VÀ CHỌN NHẠC:
+   1. Chép ảnh và các file nhạc muốn thêm vào cùng thư mục với index.html.
+   2. Trong noi-dung.js, điền tên file vào danh sách, ví dụ:
+       anhKyNiem: ["anh-1.jpg", "anh-2.jpg"],
+       danhSachNhac: ["bai-hat-2.mp3", "bai-hat-3.mp3"],
+   3. Lưu lại và tải lại trang. Ảnh hiện sau khi cây xuất hiện; dùng ‹ và › để đổi ảnh.
+      Khi có nhạc bổ sung, dùng hộp chọn ở thanh dưới để chọn bài.
+   4. Khi gửi trang cho người khác, gửi cả các file ảnh và nhạc đã khai báo.
+
+Chạm hoặc bấm vào cây để tạo hiệu ứng lấp lánh. Bấm hộp quà 3 lần để mở thư bí mật.
